@@ -1,6 +1,10 @@
-server:    heroku
+host:      heroku
 
 database:  aws psql
 
-webserver: node
+framework: express
+
+client:    vanilla 
+
+
 
