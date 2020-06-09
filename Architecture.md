@@ -1,16 +1,23 @@
-# web host: heroku
+# web host: 
+heroku
 
-# database: aws psql
+# database: 
+aws psql
 
-# backend frameworks: express, socket.io
+# backend frameworks: 
+express, socket.io
 
-# testing framework: jest
+# testing framework: 
+jest
 
-# pipe-lining tools: gulp 
+# pipe-lining tools: 
+gulp 
 
-# js client libraries: socket.io
+# js client libraries: 
+socket.io
 
-# css: vanilla
+# css: 
+vanilla
 
 
 
